@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #e2dce2, #df0897bd);
+    background-image: url("assets/petloveaveiro.jpeg");
+    background-size: cover;
+    background-position: left;
+    margin: 0;
+    padding: 0;
+    color: #2e7a39;
+}
+
+.container {
+    max-width: 720px;
+    margin: 50px auto;
+    padding: 30px 40px;
+    background: #ffffff;
+    opacity: 1;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 141, 127, 0.15);
+}
+
+.logo {
+    display: block;
+    margin: 0 auto 25px auto;
+    width: 320px;
+    border-radius: 70%;
+    box-shadow: 0 4px 12px rgba(156, 3, 149, 0.2);
+    transition: transform 0.3s ease;
+}
+.logo:hover {
+    transform: scale(1.05);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    color: #ee1199;
+    font-weight: 600;
+    font-size: 2.8em;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 1.3em;
+    color: #555;
+    font-weight: 300;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color:  #df0897b9;
+    font-weight: 600;
+    font-size: 1.8em;
+    border-bottom: 2px solid  #df0897b9;
+    padding-bottom: 6px;
+    margin-bottom: 20px;
+}
+
+ul {
+    padding-left: 20px;
+    font-size: 1.1em;
+    color: #444;
+}
+
+ul li {
+    margin-bottom: 12px;
+}
+
+strong {
+    color: #006655;
+}
+
+.contactos p {
+    font-size: 1.1em;
+    margin: 8px 0;
+}
+
+footer {
+    text-align: center;
+    color: #999;
+    font-size: 0.95em;
+    margin-top: 50px;
+}
+
+/* Botão de contato */
+.contactos {
+    text-align: center;
+}
+
+.contact-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 28px;
+    background-color:  #df0897b9;
+    color: white;
+    font-weight: 600;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.contact-btn:hover {
+    background-color: #97613d;
+    cursor: pointer;
+}
